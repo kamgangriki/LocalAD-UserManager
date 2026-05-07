@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Rapport Utilisateurs</title>
+    <style>
+        body { font-family: Segoe UI, sans-serif; background: #f4f6f9; padding: 20px; }
+        h1 { color: #0078d4; }
+        .subtitle { color: #666; font-size: 14px; margin-bottom: 30px; }
+        .cards { display: flex; gap: 20px; margin-bottom: 30px; flex-wrap: wrap; }
+        .card { background: white; border-radius: 8px; padding: 20px 30px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .card h2 { font-size: 36px; margin: 0; color: #0078d4; }
+        .card p { margin: 5px 0 0; color: #666; font-size: 14px; }
+        .card.warning h2 { color: #e8a838; }
+        .card.success h2 { color: #107c10; }
+        table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        th { background: #0078d4; color: white; padding: 12px 15px; text-align: left; }
+        td { padding: 10px 15px; border-bottom: 1px solid #eee; font-size: 14px; }
+        .inactif-row { background: #fff8f0; }
+        .badge { padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; }
+        .badge.actif { background: #dff6dd; color: #107c10; }
+        .badge.inactif { background: #fed9cc; color: #d83b01; }
+        h2.section { margin-top: 30px; color: #333; font-size: 18px; }
+        .footer { margin-top: 30px; color: #999; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <h1>📊 Rapport Utilisateurs — LocalAD-UserManager</h1>
+    <p class="subtitle">Généré le 07/05/2026 à 21:32 | Seuil inactivité : 90 jours</p>
+    <div class="cards">
+        <div class="card"><h2>6</h2><p>Utilisateurs total</p></div>
+        <div class="card success"><h2>3</h2><p>Comptes actifs</p></div>
+        <div class="card warning"><h2>3</h2><p>Comptes inactifs</p></div>
+        <div class="card"><h2>4</h2><p>Licences M365</p></div>
+        <div class="card"><h2>2</h2><p>Licences O365</p></div>
+    </div>
+    <h2 class="section">✅ Comptes actifs</h2>
+    <table><tr><th>Nom</th><th>Email</th><th>Département</th><th>Licence</th><th>Dernière connexion</th><th>Statut</th></tr><tr><td>Riki Kamgang</td><td>riki.kamgang@entreprise.fr</td><td>IT</td><td>Microsoft365</td><td>2026-04-10</td><td><span class='badge actif'>Actif</span></td></tr><tr><td>Bob Dupont</td><td>bob.dupont@entreprise.fr</td><td>Finance</td><td>Office365</td><td>2026-03-28</td><td><span class='badge actif'>Actif</span></td></tr><tr><td>David Petit</td><td>david.petit@entreprise.fr</td><td>Marketing</td><td>Office365</td><td>2026-04-30</td><td><span class='badge actif'>Actif</span></td></tr></table>
+    <h2 class="section">⚠️ Comptes inactifs</h2>
+    <table><tr><th>Nom</th><th>Email</th><th>Département</th><th>Licence</th><th>Dernière connexion</th><th>Statut</th></tr><tr class='inactif-row'><td>Alice Martin</td><td>alice.martin@entreprise.fr</td><td>RH</td><td>Microsoft365</td><td>2026-01-15</td><td><span class='badge inactif'>Inactif (112 j)</span></td></tr><tr class='inactif-row'><td>Clara Bernard</td><td>clara.bernard@entreprise.fr</td><td>IT</td><td>Microsoft365</td><td>2025-12-01</td><td><span class='badge inactif'>Inactif (157 j)</span></td></tr><tr class='inactif-row'><td>Emma Leroy</td><td>emma.leroy@entreprise.fr</td><td>RH</td><td>Microsoft365</td><td>2025-11-20</td><td><span class='badge inactif'>Inactif (168 j)</span></td></tr></table>
+    <p class="footer">LocalAD-UserManager — Riki Kamgang | linkedin.com/in/rikikamgang</p>
+</body>
+</html>
